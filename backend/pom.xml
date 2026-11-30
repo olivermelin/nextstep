@@ -52,7 +52,7 @@
         <dependency>
             <groupId>com.bucket4j</groupId>
             <artifactId>bucket4j_jdk17-core</artifactId>
-            <version>8.22.0</version>
+            <version>8.23.0</version>
         </dependency>
 
         <!-- JSON -->
@@ -84,7 +84,7 @@
         <dependency>
             <groupId>org.postgresql</groupId>
             <artifactId>postgresql</artifactId>
-            <version>42.7.14</version>
+            <version>42.7.15</version>
             <scope>runtime</scope>
         </dependency>
 
